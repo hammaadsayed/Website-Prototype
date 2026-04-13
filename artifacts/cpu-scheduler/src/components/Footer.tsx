@@ -1,24 +1,30 @@
 const team = [
-  { name: "Sayed Hammaad Imtiyaz", roll: "24CO95" },
-  { name: "Sayyed Anas Akbar",     roll: "24CO96" },
+  { name: "Sayed Hammaad Imtiyaz", roll: "24CO95"  },
+  { name: "Sayyed Anas Akbar",     roll: "24CO96"  },
+  { name: "Sayed Amir Hamza",      roll: "24CO94"  },
   { name: "Shaikh Abubakar",       roll: "24CO100" },
-  { name: "Sayed Amir Hamza",      roll: "24CO94" },
 ];
 
 export default function Footer() {
   return (
     <footer className="border-t border-border mt-16 bg-background">
-      <div className="max-w-6xl mx-auto px-4 py-6 space-y-4">
-        <div className="flex flex-wrap justify-center gap-x-8 gap-y-2">
+      <div className="max-w-6xl mx-auto px-4 py-8 space-y-6">
+
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           {team.map(m => (
-            <div key={m.roll} className="flex items-center gap-2 text-sm">
-              <span className="font-medium text-foreground">{m.name}</span>
-              <span className="font-mono text-xs px-1.5 py-0.5 rounded bg-primary/10 text-primary">{m.roll}</span>
+            <div
+              key={m.roll}
+              className="flex flex-col items-center text-center gap-1.5 px-3 py-3 rounded-lg bg-muted/40 border border-border"
+            >
+              <span className="text-sm font-semibold text-foreground leading-snug">{m.name}</span>
+              <span className="font-mono text-xs px-2 py-0.5 rounded-full bg-primary/10 text-primary font-medium">
+                {m.roll}
+              </span>
             </div>
           ))}
         </div>
 
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-3 border-t border-border text-xs text-muted-foreground">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-border text-xs text-muted-foreground">
           <span>&copy; {new Date().getFullYear()} All rights reserved</span>
           <div className="flex items-center gap-4">
             <a
@@ -47,6 +53,7 @@ export default function Footer() {
             </a>
           </div>
         </div>
+
       </div>
     </footer>
   );
