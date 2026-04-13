@@ -1,0 +1,96 @@
+I want to build a fully interactive website prototype (not a full production app) for solving Operating System CPU Scheduling numericals, specifically:
+
+SJF (Shortest Job First)
+FCFS (First Come First Serve)
+Round Robin
+
+The website should simulate a real application with connected pages, working logic, and interactive UI, following the step-by-step solving format, tables, and Gantt chart structure shown in my reference document.
+
+🎯 Objective
+
+The goal is to create a prototype website that allows students to:
+
+Input CPU scheduling problems
+Instantly get step-by-step solutions
+Visualize results using tables and Gantt charts
+
+This prototype should look and behave like a real product demo (portfolio-ready).
+
+🧩 Core Features (Prototype Level)
+1. ✍️ Input System
+Dynamic table for entering:
+Process ID
+Arrival Time (AT)
+Burst Time (BT)
+Add/remove processes
+Time Quantum input (for Round Robin)
+(Optional Prototype) Image upload button (UI only or basic OCR mock)
+2. ⚙️ Working Algorithm Logic (Must Work)
+
+Implement real logic using JavaScript:
+
+✅ FCFS
+Sort by arrival time
+Calculate CT, TAT, WT
+✅ SJF (Non-Preemptive)
+Select shortest job among arrived processes
+Handle idle CPU
+✅ Round Robin
+Queue-based execution
+Time quantum handling
+Track remaining burst time
+3. 📊 Dynamic Output Section
+📋 Table Output:
+Process | AT | BT | CT | TAT | WT | RT
+📈 Gantt Chart:
+Visual timeline (HTML/CSS or JS-based bars)
+Clearly show execution order
+🧮 Step-by-Step Solution:
+Show how each value is calculated
+Match exam-style format
+🔗 Website Flow (All Connected)
+🏠 Home Page
+Select algorithm (SJF / FCFS / RR)
+“Start Solving” button
+✍️ Input Page
+Enter process details
+Click “Solve”
+📊 Result Page
+Show:
+Table
+Gantt chart
+Calculations
+Button: Edit Input / Recalculate
+💾 (Optional) History Section
+Store previous inputs using local storage
+🔄 Connectivity Requirements
+Pages must be fully connected (multi-page or SPA)
+Data should flow properly:
+Input → Processing → Output
+No static pages — everything must be interactive
+Use state management (JS variables / local storage)
+🎨 UI/UX Design (Prototype Quality)
+Clean, modern design (student-friendly)
+Card-based layout
+Smooth transitions
+Responsive (mobile + desktop)
+Highlight Gantt chart visually
+Optional: Dark mode
+🛠️ Tech Stack (Prototype)
+Frontend: HTML + CSS + JavaScript
+(Optional) Framework: React.js
+Charts: Custom CSS / Chart.js
+Storage: LocalStorage
+🎯 Final Expectation
+
+The website should behave like a real working prototype, where:
+
+User inputs data
+Algorithms run correctly
+Output is displayed in a clear, structured, and visually appealing format
+
+This should be suitable for:
+
+🎓 College project
+💼 Portfolio showcase
+📊 Demo presentation
